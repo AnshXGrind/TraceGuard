@@ -5,7 +5,6 @@ from pathlib import Path
 
 import traceguard
 
-
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 
 
