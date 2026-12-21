@@ -5,43 +5,31 @@
 
 ## Completed
 
-- Development environment audited.
-- Python 3.12 selected.
-- Git identity verified.
-- Initial product requirements documented.
-- Initial architecture documented.
-- Initial event envelope proposed.
-- Architecture decisions recorded.
-- Research and experimentation frameworks created.
-- Git repository initialized on main.
-- Initial foundation committed and pushed to GitHub.
-- Public GitHub repository verified.
+- Initial environment audit.
+- Product requirements and architecture.
+- Research and experimentation framework.
+- GitHub repository foundation.
+- Automated linting and formatting.
+- GitHub Actions CI.
+- Initial foundation tests.
+- FastAPI application foundation.
+- Environment-based configuration.
+- Initial logging.
+- Health and readiness endpoints.
+- API integration tests.
+- Local API startup script.
 
-## In progress
+## Current implementation boundary
 
-- Repository quality gate.
-- Automated linting and testing.
-- GitHub Actions continuous integration.
-- Local verification workflow.
+The API is operational as an initial application foundation.
 
-## Not yet implemented
-
-- Backend API.
-- Database models and migrations.
-- Data ingestion.
-- Data quality engine.
-- Anomaly detection.
-- Model monitoring.
-- Fault simulator.
-- Incident management.
-- Root-cause engine.
-- Frontend.
-- Production observability.
+No database integration, data ingestion, anomaly detection,
+incident persistence or root-cause diagnosis is implemented yet.
 
 ## Current milestone
 
-STEP 02 - Repository Quality Gate.
+STEP 03 - Backend Foundation.
 
 ## Next milestone
 
-STEP 03 - Backend foundation and application configuration.
+STEP 04 - Database foundation, persistence model and migrations.

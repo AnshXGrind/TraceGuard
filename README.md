@@ -112,3 +112,29 @@ See `docs/PRD.md` and `docs/project-status.md`.
 ## License
 
 A project license will be selected and added before the first public release.
+
+## Running the backend API
+
+Install dependencies and run all quality checks:
+
+```powershell
+.\scripts\verify.ps1
+```
+
+Start the local API:
+
+```powershell
+.\scripts\run-api.ps1
+```
+
+Interactive OpenAPI documentation:
+
+http://127.0.0.1:8000/docs
+
+Initial health endpoints:
+
+- `/api/v1/health/live`
+- `/api/v1/health/ready`
+
+The readiness endpoint currently reports application-process readiness.
+External dependency checks will be added in later milestones.
