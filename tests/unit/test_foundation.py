@@ -19,9 +19,7 @@ class FoundationTests(unittest.TestCase):
         self.assertTrue((PROJECT_ROOT / "docs" / "PRD.md").is_file())
 
     def test_architecture_document_exists(self):
-        self.assertTrue(
-            (PROJECT_ROOT / "docs" / "architecture" / "system-overview.md").is_file()
-        )
+        self.assertTrue((PROJECT_ROOT / "docs" / "architecture" / "system-overview.md").is_file())
 
     def test_pyproject_exists(self):
         self.assertTrue((PROJECT_ROOT / "pyproject.toml").is_file())
