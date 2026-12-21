@@ -8,7 +8,7 @@ machine learning models and AI-powered production systems.
 
 ## Project status
 
-**Current stage:** Repository foundation and product specification.
+**Current stage:** Repository foundation and automated quality gate.
 
 The initial repository is intentionally minimal. Product functionality
 will be implemented incrementally and supported by reproducible tests.
@@ -59,27 +59,33 @@ src/            Python application packages
 tests/          Automated tests
 scripts/        Development and verification scripts
 configs/        Non-secret application configuration
-data/           Local datasets; excluded from Git
+data/           Local datasets; raw data is excluded from Git
 ```
 
 ## Development environment
 
-The initial supported Python version is 3.12.
+The supported Python version is 3.12.
 
-Check the interpreter:
+Verify the interpreter:
 
 ```powershell
 py -3.12 --version
 ```
 
-Run the foundation tests:
+Run the complete local quality gate:
 
 ```powershell
-$env:PYTHONPATH = "$PWD\src"
-py -3.12 -m unittest discover -s tests\unit -v
+.\scripts\verify.ps1
 ```
 
-No external Python dependencies are required for the initial foundation tests.
+This script creates a local virtual environment when needed, installs
+the development dependencies, runs Ruff, executes pytest and checks
+Python compilation.
+
+## Continuous integration
+
+GitHub Actions automatically runs the quality checks on pushes to
+`main` and pull requests targeting `main`.
 
 ## Research and evaluation
 

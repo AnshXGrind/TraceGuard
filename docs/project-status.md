@@ -5,14 +5,24 @@
 
 ## Completed
 
-- Initial project environment audit.
+- Development environment audited.
 - Python 3.12 selected.
 - Git identity verified.
-- Initial product scope documented.
+- Initial product requirements documented.
 - Initial architecture documented.
 - Initial event envelope proposed.
-- Initial architecture decisions recorded.
+- Architecture decisions recorded.
 - Research and experimentation frameworks created.
+- Git repository initialized on main.
+- Initial foundation committed and pushed to GitHub.
+- Public GitHub repository verified.
+
+## In progress
+
+- Repository quality gate.
+- Automated linting and testing.
+- GitHub Actions continuous integration.
+- Local verification workflow.
 
 ## Not yet implemented
 
@@ -30,8 +40,8 @@
 
 ## Current milestone
 
-Repository foundation.
+STEP 02 - Repository Quality Gate.
 
 ## Next milestone
 
-Repository review, initial Git commit and remote GitHub setup.
+STEP 03 - Backend foundation and application configuration.

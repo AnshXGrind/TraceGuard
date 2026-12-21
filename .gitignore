@@ -26,7 +26,8 @@ htmlcov/
 !.env.example
 
 # Local datasets and experiment artifacts
-data/
+/data/*
+!/data/README.md
 artifacts/
 mlruns/
 checkpoints/
